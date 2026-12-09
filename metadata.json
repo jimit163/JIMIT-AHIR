@@ -1,0 +1,8 @@
+{
+  "name": "Jimmi AI",
+  "description": "Multilingual AI Agent for India with Google Sign-In, cloud chat history, and Gemini AI Logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
